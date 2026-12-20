@@ -1,4 +1,4 @@
-### Olá, eu sou o Marcos Araújo 👋
+### Olá, me chamo Marcos Araújo 👋
 
 **Desenvolvedor Backend Java** | Graduado em **Engenharia da Computação** (Estácio)
 
@@ -20,23 +20,6 @@ Construo APIs RESTful e arquiteturas em microsserviços com **Java 17+** e **Spr
 
 ---
 
-### 🚀 Projetos em Destaque
-
-- **💳 [E-commerce Pagamentos API](https://github.com/marcosarauujo/desafio_pagamentos_api)**
-  API RESTful com integração em tempo real a gateway de pagamentos via **OpenFeign**, **Spring Security (JWT)**, **PostgreSQL** e **Docker**.
-
-- **🏥 Sistema de Gestão Clínica — Terapia Ocupacional (Freelancer)**
-  Ecossistema distribuído em Java/Spring Boot para fluxo clínico completo:
-  [`ms-autenticacao`](https://github.com/marcosarauujo/ms-autenticacao) · [`anamnese`](https://github.com/marcosarauujo/anamnese) · [`ms_relatorio`](https://github.com/marcosarauujo/ms_relatorio) · [`bff-relatorio`](https://github.com/marcosarauujo/bff-relatorio) · [`gerador_relatorio_to`](https://github.com/marcosarauujo/gerador_relatorio_to)
-
-- **📅 Ecossistema de Microsserviços — Agendador de Tarefas**
-  Arquitetura com 4 serviços independentes comunicando via **OpenFeign**, usando **PostgreSQL**, **MongoDB**, **JavaMailSender + Thymeleaf** e **Docker**:
-  [`usuario`](https://github.com/marcosarauujo/usuario) · [`agendador-tarefas`](https://github.com/marcosarauujo/agendador-tarefas) · [`notificacao`](https://github.com/marcosarauujo/notificacao) · [`bff-agendador-tarefas`](https://github.com/marcosarauujo/bff-agendador-tarefas)
-
-- **🛒 [Produtos e Categorias API](https://github.com/marcosarauujo/desafio_produtos_api)**
-  CRUD relacional com **PostgreSQL**, **Spring Data JPA**, **MapStruct**, tratamento global de exceções e documentação **Swagger/OpenAPI**.
-
----
 
 ### 📫 Contato
 
