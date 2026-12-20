@@ -1,6 +1,6 @@
 ### Olá, me chamo Marcos Araújo 👋
 
-**Desenvolvedor Backend Java** | Graduado em **Engenharia da Computação** (Estácio)
+**Desenvolvedor Backend Java** | Graduado em **Engenharia da Computação** 
 
 Construo APIs RESTful e arquiteturas em microsserviços com **Java 17+** e **Spring Boot**, com foco em código limpo, segurança (JWT), testes automatizados e containerização com Docker.
 
